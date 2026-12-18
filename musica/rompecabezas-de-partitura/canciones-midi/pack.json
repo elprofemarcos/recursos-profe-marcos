@@ -1,0 +1,18 @@
+{
+  "id": "canciones-midi-infantiles",
+  "titulo": "Canciones MIDI infantiles",
+  "juego": "Rompecabezas de partitura",
+  "asignatura": "Música",
+  "tipo": "canciones-midi",
+  "nivel": "Primaria",
+  "autor": "Profe Marcos",
+  "version": "1.0",
+  "descripcion": "Martinillo, Estrellita dónde estás y Campanitas del lugar en MIDI.",
+  "archivo_principal": "midi/Martinillo.mid",
+  "como_importar": [
+    "Modo profe",
+    "Importar MIDI"
+  ],
+  "sustituye_contenido_anterior": false,
+  "origen_material": "Archivos MIDI preparados para el juego"
+}

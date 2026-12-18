@@ -1,0 +1,19 @@
+{
+  "id": "pack-6-instrumentos",
+  "titulo": "Pack de 6 instrumentos",
+  "juego": "¿Qué instrumento suena?",
+  "asignatura": "Música",
+  "tipo": "instrumentos",
+  "nivel": "Primaria",
+  "autor": "Profe Marcos",
+  "version": "1.0",
+  "descripcion": "Ukelele, violonchelo, trombón, oboe, campanas y banjo con imagen y sonido MIDI.",
+  "archivo_principal": "importar/pack-6-instrumentos.json",
+  "como_importar": [
+    "Modo profe",
+    "Copia de seguridad",
+    "Importar copia JSON"
+  ],
+  "sustituye_contenido_anterior": true,
+  "origen_material": "Imágenes y sonidos preparados para Profe Marcos"
+}

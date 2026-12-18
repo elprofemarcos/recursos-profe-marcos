@@ -1,0 +1,19 @@
+{
+  "id": "preguntas-navidad-escape-rooms",
+  "titulo": "Preguntas de Navidad",
+  "juego": "Creador de Escape Rooms",
+  "asignatura": "Música, Matemáticas y Lengua",
+  "tipo": "preguntas-csv",
+  "nivel": "Primaria",
+  "autor": "Profe Marcos",
+  "version": "1.0",
+  "descripcion": "18 preguntas navideñas listas para importar en escape rooms.",
+  "archivo_principal": "preguntas/preguntas-navidad-musica.csv",
+  "como_importar": [
+    "Modo profe",
+    "Banco de preguntas",
+    "Importar CSV"
+  ],
+  "sustituye_contenido_anterior": false,
+  "origen_material": "Preguntas preparadas para Profe Marcos"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "nombre-del-pack",
+  "titulo": "Nombre del pack",
+  "juego": "Nombre exacto del juego",
+  "asignatura": "Musica",
+  "tipo": "preguntas",
+  "nivel": "Primaria",
+  "autor": "Nombre del autor",
+  "version": "1.0",
+  "descripcion": "Qué añade este pack y qué forma nueva de jugar permite.",
+  "archivo_principal": "preguntas.csv",
+  "como_importar": [
+    "Abre el juego",
+    "Entra en Modo profe",
+    "Indica la ruta exacta",
+    "Elige el archivo"
+  ],
+  "sustituye_contenido_anterior": false,
+  "origen_material": "Material propio o fuente autorizada"
+}
